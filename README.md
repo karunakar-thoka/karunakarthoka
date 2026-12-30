@@ -24,3 +24,4 @@ Based in **Sheffield, UK** · Open to Graduate Embedded, Firmware, Systems Integ
 
 ## GitHub Stats
 ![Karunakar's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true)
+[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)
